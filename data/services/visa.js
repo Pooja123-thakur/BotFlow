@@ -1,0 +1,30 @@
+window.KB = window.KB || { services: {}, domains: {}, docs: {}, shared: {} };
+
+window.KB.services.visa = {
+  faq: [
+    { q: "Do we need a visa for this country?", a: "Visa requirement depends on your passport nationality and destination policy (visa-free, visa-on-arrival, or pre-approved visa). Use our visa wizard/check-eligibility flow to confirm." },
+    { q: "Do you support online visa application?", a: "Yes, we support visa application preparation for online and appointment-based processes depending on destination rules." },
+    { q: "Do you provide appointment booking support?", a: "Yes, appointment scheduling guidance/support is included in applicable visa assistance plans." },
+    { q: "What is the step-by-step visa process?", a: "Typical flow: eligibility check, checklist prep, form filling, appointment booking, documentation review, submission, biometrics/interview, and status tracking." },
+    { q: "Do you provide visa approval and rejection statistics?", a: "We can share general trend guidance, but approval/rejection is always at embassy discretion and can vary by profile and destination." },
+    { q: "What happens if visa is rejected?", a: "If rejection is due to our documentation error, refund policy applies with official rejection proof. Otherwise, we help you review reasons and reapply correctly." },
+    { q: "What should we do once visa is approved?", a: "After approval, finalize paid flight/hotel bookings, confirm itinerary, and prepare travel essentials for departure." },
+    { q: "How is visa application submitted?", a: "Submission is done by the applicant at the relevant embassy/VFS center or destination portal as per process rules." },
+    { q: "What are checklist documents for visa application?", a: "Checklist usually includes passport, application form, photos, travel itinerary, accommodation proof, insurance, finances, and purpose documents." },
+    { q: "How do we track visa status?", a: "Status can be tracked via embassy/VFS reference or portal credentials. We can guide you on where and how to check." },
+    { q: "What types of visa are available?", a: "Common types include tourism, business, family visit, study, work, and transit (depends on destination policy)." },
+    { q: "What should I carry on visa interview day?", a: "Carry originals and copies of required documents, appointment confirmation, and passport. Arrive at least 15 minutes early." },
+    { q: "Who can attend the visa interview?", a: "Usually the applicant must attend in person unless exempt by local rules (for example age/category-based exemptions)." },
+    { q: "How can I prepare for visa interview questions?", a: "Be consistent with your travel purpose, itinerary, finances, and return intent. Keep answers concise and document-backed." },
+    { q: "What is visa assistance service?", a: "Visa assistance supports application preparation, including form filling, appointment scheduling guidance, and documentation support." },
+    { q: "Are you visa agents?", a: "No. We are travel agents/documentation assistance providers. Visa decisions remain with the embassy." },
+    { q: "How to apply for visa services?", a: "Use the visa services form, submit required details, and our team guides you through documentation and next steps." },
+    { q: "Does visa assistance guarantee approval?", a: "No. Visa approval is solely at embassy/consulate discretion." },
+    { q: "How much does visa assistance cost?", a: "Visa processing assistance starts from around $150. Total can vary by destination, visa type, age, and selected services." },
+    { q: "What is total estimated cost with docs?", a: "Typical combined starting estimate can be around $260 including assistance and basic visa-support documents." },
+    { q: "What is refund policy for visa assistance?", a: "Full refund is available only when rejection is specifically due to our documentation error, with official rejection proof; processing timeline applies." },
+    { q: "How long is visa assistance support valid?", a: "Support can extend up to 3 months from service start, subject to case type and timelines." },
+    { q: "Do you provide checklist documents by country?", a: "Yes. We can provide common and country-specific checklist guidance for Schengen, UK, and selected Asia destinations." },
+    { q: "Do you provide templates like cover letter and sponsorship letter?", a: "Yes. Template guidance is available for cover letter, invitation letter, sponsorship letter, and day-wise itinerary." },
+  ],
+};
